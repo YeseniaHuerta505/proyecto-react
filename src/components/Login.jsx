@@ -38,7 +38,7 @@ function Login({ setUser }) {
     setPassword("");
   };
 
-  // 👇 EL RETURN VA DENTRO DE LA FUNCIÓN
+  // EL RETURN VA DENTRO DE LA FUNCIÓN
   return (
     <div className="login-wrapper">
       <div className="container">
